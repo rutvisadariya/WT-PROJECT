@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Helvetica Neue', sans-serif;
+    color: #000;
+    background-color: #f7f7f7;
+}
+
+.container-nav {
+     display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+    margin: 0 auto; 
+    padding: 0 30px;
+}
+
+header {
+    background-color: #fdfdfd;
+    border-bottom: 1px solid #e0e0e0; 
+    padding: 10px 0; 
+    width: 100%;
+}
+
+.logo {
+    font-size: 2rem; 
+    font-weight: bold;
+    color: #000;
+}
+
+.nav-link {
+    display: flex; 
+    list-style: none; 
+    gap: 45px; 
+    padding: 0;
+    margin: 0;
+}
+
+.nav-link a {
+    text-decoration: none; 
+    color: #333;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.login{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+} 
+
+.login a {
+    text-decoration: none;
+    color: #333;
+    font-size: 1rem;
+}    
+
+.cart {
+    size: 50px;
+    cursor: pointer;
+}
+
+.section {
+    background-color: #f7f7f7;
+    padding: 30px 0;
+}
+
+.section-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.section-text {
+    flex: 1;
+    width: 50px;
+}
+
+.subtitle {
+    font-size: 50px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    color: #555;
+    padding-left: 79px;
+}
+
+.title {
+    font-size: 100px;
+    font-weight: 500;
+    padding-left: 75px; 
+}
+
+.section-image {
+    flex: 1;
+    min-width: 300px;
+    text-align: right;
+}
+
+.section-image img {
+    width: 650px;
+    height: auto;
+    border-radius: 5px;
+    padding:30px 70px;
+    padding-right: 20px;
+}
+
+footer {
+      background-color: #ccc;
+      padding: 20px 30px;
+      text-align: center;
+      font-size: 0.95rem;
+      color: #555;
+      margin-top: 100px;
+      box-shadow: 0 -1px 3px rgba(0, 0, 0, 0.05);
+    }
+
+@media (width: 768px) {
+    .title {
+        font-size: 50px;
+    }
+
+    .subtitle {
+        font-size: 25px;
+    }
+
+    .section-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .section-image {
+        text-align: center;
+        padding-left: 0;
+        margin-top: 20px;
+        border-radius: 25px;
+    }
+}
+
+
+
+/* conntact*/
+.contact-heading {
+    text-align: center;
+    font-size: 25px;
+    margin: 40px 20px 20px;
+    font-weight: bold;
+    color: #333;
+}
+
+.contact-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 500px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.contact-box {
+    display: flex;
+    align-items: left;
+    justify-content: left;
+    background-color: #ffffff;
+    padding: 30px;
+    gap: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.icon {
+    font-size: 22px;
+    min-width: 40px;
+}
+
+.details h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+    color: #111;
+    font-weight: 700;
+}
+
+.details p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.5;
+}
+
+
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container-nav">
+            <div class="logo">SPARKEL</div>
+            <nav>
+                <ul class="nav-link">
+                    <li><span><a href="home.html">🏠HOME</a></span></li>
+                    <li><span><a href="product.html">🛍️PRODUCTS</a></span></li>
+                    <li><span><a href="about.html">ℹ️ABOUT US</a></span></li>
+                    <li><span><a href="contact.html">✉️CONTACT US</a></span></li>
+                </ul>
+            </nav>
+            <div class="login">
+                <a href="login.html">Login</a>
+                <span class="cart"><a href="add-to-cart.html">🛒</a></span>
+            </div>
+        </div>
+   </header>
+    <section id="contact" class="contact-section">
+        <h2 class="contact-heading"> CONTACT  US</h2>
+        
+        <div class="contact-container">
+            <div class="contact-box">
+                <div class="icon">📍</div>
+                <div class="details">
+                    <h3>OUR ADDRESS</h3>
+                    <p>80ft Road, Rajkot 360004</p>
+                </div>
+            </div>
+
+            <div class="contact-box">
+                <div class="icon">✉️</div>
+                <div class="details">
+                    <h3>OPENNING HOUR</h3>
+                    <p>9:30 AM to 6:00 PM</p>
+                </div>
+            </div>
+
+            <div class="contact-box">
+                <div class="icon">📞</div>
+                <div class="details">
+                    <h3>PHONE NUMBER</h3>
+                    <p>7895651423</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+    <p>&copy; 2025 Ceramic Shop. All rights reserved.</p>
+  </footer>
+</body>
+</html>

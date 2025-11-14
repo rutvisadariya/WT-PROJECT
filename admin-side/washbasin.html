@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>wash-basin</title>
+  <style>
+    /* ========== Reset and Base Styles ========== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      background-color: #f7f7f7;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    /* ========== Header Navigation ========== */
+   /* ========== Header Navigation ========== */
+header {
+  background-color: #ffffff;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky; 
+  top: 0;
+  z-index: 100;
+}
+
+/* Logo */
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #000;
+  letter-spacing: 1px;
+}
+
+/* Navigation menu */
+header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+header nav ul li a {
+  font-weight: 600;
+  font-size: 1rem;
+  color: #333;
+  padding: 8px 0;
+  transition: 0.3s;
+  border-bottom: 2px solid transparent;
+}
+
+/* Hover effect */
+header nav ul li a:hover,
+header nav ul li a.active {
+  color: #3498db;
+  border-bottom: 2px solid #3498db;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px;
+  }
+
+  header nav ul {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+  }
+}
+
+
+    .sub-nav ul li a {
+      font-weight: 600;
+      color: #555;
+      transition: color 0.3s ease;
+    }
+
+    .sub-nav ul li a:hover {
+      color: #3498db;
+    }
+
+    /* ========== Product Grid ========== */
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+      padding: 40px 30px;
+    }
+
+    .product-card {
+      background-color: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .product-card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+    }
+
+    .product-card p {
+      font-size: 1rem;
+      margin-bottom: 15px;
+      color: #666;
+    }
+
+    .product-card button {
+      background-color: #3498db;
+      color: white;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .product-card button:hover {
+      background-color: #2176b5;
+    }
+  .product-card img {
+    width: 100%;
+    height: 220px;      /* Set fixed height */
+    object-fit: cover;  /* Crop without stretching */
+    border-radius: 10px;
+  }
+
+    /* ========== Footer ========== */
+    footer {
+      background-color: #ccc;
+      padding: 20px 30px;
+      text-align: center;
+      font-size: 0.95rem;
+      color: #555;
+      margin-top: auto;
+      box-shadow: 0 -1px 3px rgba(0, 0, 0, 0.05);
+    }
+
+    /* ========== Responsive ========== */
+    @media (max-width: 768px) {
+      nav ul.nav-link {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        margin-top: 10px;
+      }
+
+      .sub-nav ul {
+        flex-direction: column;
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+   <!-- Header -->
+  <header>
+    <div class="logo">SPARKEL</div>
+    <nav>
+      <ul>
+        <li><a href="home.html" class="active">🏠 HOME</a></li>
+        <li><a href="product.html">🛍️ PRODUCTS</a></li>
+        <li><a href="dashboard.html">📊 DASHBOARD</a></li>
+        <li><a href="addproduct.html">➕ ADD PRODUCT</a></li>
+        <li><a href="order.html">📦 ORDER</a></li>
+        <li><a href="logout.html">🚪 LOGOUT</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <main>
+    <h2 style="text-align: center;padding-top: 10px;">WASH-BASIN</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="image/wash36.jpg" >
+        <h3>Verdant Vintage Basin</h3>
+        <p>$25.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash2.jpg" >
+        <h3>Modern Cloud Vessel</h3>
+        <p>$12.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash3.jpg" >
+        <h3>Marble Mist Basin</h3>
+        <p>$18.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash4.jpg" >
+        <h3>Obsidian Luxe Sink</h3>
+        <p>$25.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash5.jpg">
+        <h3>Navy Elegance Bowl</h3>
+        <p>$30.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash6.jpg">
+        <h3>Carrara Crown Basin</h3>
+        <p>$35.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash7.jpg">
+        <h3>Regal Sapphire Bowl</h3>
+        <p>$12.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash8.jpg">
+        <h3>Ornate Blossom Basin</h3>
+        <p>15.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash9.jpg">
+        <h3>Silken Wave Sink</h3>
+        <p>$20.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash10.jpg">
+        <h3>Rustic Zen Vessel</h3>
+        <p>$10.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash11.jpg">
+        <h3>StoneShadow Basin</h3>
+        <p>$13.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash12.jpg">
+        <h3>FrostPetal Bowl</h3>
+        <p>$30.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash13.jpg">
+        <h3>Fiesta Bloom Vessel</h3>
+        <p>$35.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash14.jpg">
+        <h3>PearlGrid Sink</h3>
+        <p>$26.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash37.jpg">
+        <h3>Sahara Sandstone Bowl</h3>
+        <p>$35.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash16.jpg">
+        <h3>Zen Minimalist Basin</h3>
+        <p>$30.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash17.jpg">
+        <h3>Elegance Bowl Sink</h3>
+        <p>$35.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash18.jpg">
+        <h3>Golden Glass Basin</h3>
+        <p>$20.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash19.jpg">
+        <h3>Marble Mist Washbowl</h3>
+        <p>$16.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash20.jpg">
+        <h3>Chrome Reflection Sink</h3>
+        <p>$18.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash21.jpg">
+        <h3>Copper Luxe Basin</h3>
+        <p>$20.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash22.jpg">
+        <h3>Black Gold Sink</h3>
+        <p>$24.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash23.jpg">
+        <h3>Pastel Ceramic Basin</h3>
+        <p>$30.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash24.jpg">
+        <h3>Wave Edge White Basin</h3>
+        <p>$15.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash25.jpg">
+        <h3>Classic Oval Vanity Sink</h3>
+        <p>$31.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash26.jpg">
+        <h3>NatureWood Basin</h3>
+        <p>$19.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash27.jpg">
+        <h3>Blossom Bowl Sink</h3>
+        <p>$20.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash28.jpg">
+        <h3>Amber Glass Basin</h3>
+        <p>$36.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash29.jpg">
+        <h3>Crystal Marble Sink</h3>
+        <p>$35.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash30.jpg">
+        <h3>Mirror Shine Vessel</h3>
+        <p>$41.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash31.jpg">
+        <h3>Bronze Aura Basin</h3>
+        <p>$50.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash32.jpg">
+        <h3>Obsidian Rose Wash</h3>
+        <p>$33.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash33.jpg">
+        <h3>Lilac Dream Basin</h3>
+        <p>$29.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash34.jpg">
+        <h3>Sculpted Wave Basin</h3>
+        <p>$34.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash35.jpg">
+        <h3>Timeless Oval Vanity</h3>
+        <p>$25.00</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Ceramic Shop. All rights reserved.</p>
+  </footer>
+</body>
+</html>

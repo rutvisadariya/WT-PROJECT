@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Ceramic Shop</title>
+  <style>
+    
+    /* ========== Reset & Base Styles ========== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      color: #333;
+      background-color: #f7f7f7;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* ========== Header / Navigation ========== */
+    .nav {
+      background-color: #fdfdfd;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .nav .logo {
+      font-size: 1.8rem;
+      font-weight: bold;
+      color: #000;
+      letter-spacing: 1px;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    .nav-links li a {
+      color: #000;
+      font-weight: 600;
+      font-size: 1rem;
+      padding: 5px 0;
+      transition: color 0.3s ease, border-bottom 0.3s ease;
+    }
+
+    .nav-links li a:hover,
+    .nav-links li a.active {
+      color: #3498db;
+      border-bottom: 2px solid #3498db;
+    }
+
+    /* ========== Main Content ========== */
+    .main-content-wrapper {
+      flex: 1;
+      max-width: 1200px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    .main-content-wrapper h2,
+    .main-content-wrapper h3 {
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    .main-content-wrapper h2 {
+      font-size: 2rem;
+      color: #121212;
+    }
+
+    .main-content-wrapper h3 {
+      font-size: 1.5rem;
+      margin-top: 40px;
+      color: #121212;
+    }
+
+    /* ========== Stats Boxes ========== */
+    .stats {
+      display: flex;
+      gap: 25px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 40px;
+    }
+
+    .stats div {
+      background-color: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+      font-size: 1.2rem;
+      font-weight: 600;
+      text-align: center;
+      flex: 1;
+      min-width: 200px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .stats div:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+    }
+
+    /* ========== Pie Chart Section ========== */
+    .chart-container {
+      display: flex;
+      gap: 40px;
+      align-items: center;
+      justify-content: center;
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+      max-width: 700px;
+      margin: 0 auto 40px auto;
+      flex-wrap: wrap;
+    }
+
+    .pie {
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      background: conic-gradient(
+        #e74c3c 0% 40%,
+        #f1c40f 40% 70%,
+        #3498db 70% 100%
+      );
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+      flex-shrink: 0;
+    }
+
+    .pie:hover {
+      transform: scale(1.05);
+    }
+
+    .legend {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      font-size: 1.1rem;
+    }
+
+    .legend span {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .box {
+      width: 20px;
+      height: 20px;
+      border-radius: 4px;
+    }
+
+    .box.tiles { background-color: #e74c3c; }
+    .box.pots { background-color: #f1c40f; }
+    .box.wash { background-color: #3498db; }
+
+    /* ========== Footer ========== */
+    footer {
+      background-color: #ccc;
+      padding: 20px 30px;
+      text-align: center;
+      font-size: 0.95rem;
+      color: #555;
+      margin-top: auto;
+      box-shadow: 0 -1px 3px rgba(0, 0, 0, 0.05);
+    }
+
+    /* ========== Responsive Design ========== */
+    @media (max-width: 768px) {
+      .nav {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .nav .logo {
+        margin-bottom: 10px;
+      }
+
+      .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        width: 100%;
+        gap: 10px;
+      }
+
+      .stats {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .stats div {
+        width: 90%;
+        max-width: 300px;
+      }
+
+      .chart-container {
+        flex-direction: column;
+        width: 90%;
+      }
+
+      .pie {
+        width: 180px;
+        height: 180px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .nav-links li a {
+        font-size: 0.85rem;
+      }
+
+      .main-content-wrapper h2 {
+        font-size: 1.5rem;
+      }
+
+      .main-content-wrapper h3 {
+        font-size: 1.2rem;
+      }
+
+      .pie {
+        width: 140px;
+        height: 140px;
+      }
+
+      .legend {
+        font-size: 0.95rem;
+        align-items: center;
+      }
+    }
+  </style>
+  </style>
+</head>
+<body>
+  <div class="nav">
+    <div class="logo">SPARKEL</div>
+    <ul class="nav-links">
+     <li><a href="home.html">🏠 HOME</a></li>
+        <li><a href="product.html">🛍️ PRODUCTS</a></li>
+        <li><a href="dashboard.html">📊 DASHBOARD</a></li>
+        <li><a href="addproduct.html">➕ ADD PRODUCT</a></li>
+        <li><a href="order.html">📦 ORDER</a></li>
+        <li><a href="logout.html">🚪 LOGOUT</a></li>
+  </div>
+
+  <div class="main-content-wrapper">
+    <h2>Dashboard Overview</h2>
+    <div class="stats">
+      <div>Total Products: 50</div>
+      <div>Total Orders: 120</div>
+      <div>Revenue: $3,000</div>
+    </div>
+
+    <h3>Product Distribution</h3>
+    <div class="chart-container">
+      <div class="pie"></div>
+      <div class="legend">
+        <span><div class="box tiles"></div> Tiles - 40%</span>
+        <span><div class="box pots"></div> Pots - 30%</span>
+        <span><div class="box wash"></div> Wash Basin - 30%</span>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Ceramic Shop Admin. All rights reserved.</p>
+  </footer>
+</body>
+</html>

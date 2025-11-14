@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>product</title>
+ <style>
+    /* ========== Reset and Base Styles ========== */
+   * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      background-color: #f7f7f7;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    /* ========== Header Navigation ========== */
+    header {
+      background-color: #fff;
+      padding: 15px 30px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .container-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      font-weight: bold;
+      color: #000;
+      letter-spacing: 1px;
+    }
+
+    nav ul.nav-link {
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul.nav-link li a {
+      font-weight: 600;
+      font-size: 1rem;
+      color: #000;
+      padding: 6px 0;
+      display: flex;
+      transition: color 0.3s ease, border-bottom 0.3s ease;
+    }
+
+    nav ul.nav-link li a:hover {
+      color: #3498db;
+      border-bottom: 2px solid #3498db;
+    }
+
+    /* ========== Sub Navigation ========== */
+    .sub-nav {
+      margin-top: 10px;
+      width:50%;
+      margin-left: 25%;
+      background-color: #dcdcdc;
+      padding: 15px 20px;
+      text-align: center;
+      box-shadow: inset 0 -1px 0 #ddd;
+    }
+
+    .sub-nav ul {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .sub-nav ul li a {
+      font-weight: 600;
+      color: #555;
+      transition: color 0.3s ease;
+    }
+
+    .sub-nav ul li a:hover {
+      color: #3498db;
+    }
+
+
+    /* ========== Product Grid ========== */
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+      padding: 40px 30px;
+    }
+
+    .product-card {
+      background-color: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .product-card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+    }
+
+    .product-card p {
+      font-size: 1rem;
+      margin-bottom: 15px;
+      color: #666;
+    }
+
+    .product-card button {
+      background-color: #3498db;
+      color: white;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .product-card button:hover {
+      background-color: #2176b5;
+    }
+    
+      .product-card img {
+    width: 100%;
+    height: 220px;      /* Set fixed height */
+    object-fit: cover;  /* Crop without stretching */
+    border-radius: 10px;
+  }
+
+
+    /* ========== Footer ========== */
+    footer {
+      background-color: #ccc;
+      padding: 20px 30px;
+      text-align: center;
+      font-size: 0.95rem;
+      color: #555;
+      margin-top: auto;
+      box-shadow: 0 -1px 3px rgba(0, 0, 0, 0.05);
+    }
+
+    /* ========== Responsive ========== */
+    @media (max-width: 768px) {
+      nav ul.nav-link {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        margin-top: 10px;
+      }
+
+      .sub-nav ul {
+        flex-direction: column;
+        gap: 10px;
+      }
+      
+    }
+  </style>
+</head>
+<body>
+   <header>
+        <div class="container-nav">
+            <div class="logo">SPARKEL</div>
+            <nav>
+                <ul class="nav-link">
+                    <li><a href="home.html">🏠 HOME</a></li>
+        <li><a href="product.html">🛍️ PRODUCTS</a></li>
+        <li><a href="dashboard.html">📊 DASHBOARD</a></li>
+        <li><a href="addproduct.html">➕ ADD PRODUCT</a></li>
+        <li><a href="order.html">📦 ORDER</a></li>
+        <li><a href="logout.html">🚪 LOGOUT</a></li>
+                </ul>
+              </nav>
+        </div>
+   </header>
+
+  <main>
+  <div class="sub-nav">
+    <ul>
+      <li><a href="tiles.html">TILES</a></li>
+      <li><a href="pots.html">POTS</a></li>
+      <li><a href="washbasin.html">WASH-BASIN</a></li>
+    </ul>
+  </div>
+
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="image/rock-11.jpg" >
+        <h3>Morden Rock</h3>
+        <p>$25.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/pots12.jpg" >
+        <h3>Archie Grey</h3>
+        <p>$12.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash5.jpg">
+        <h3>Navy Elegance Bowl</h3>
+        <p>$30.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/COBBLE ANCHOR R1.jpg" >
+        <h3>Cobble Anchor</h3>
+        <p>$18.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/pots3.jpg" >
+        <h3>painted Square Pots</h3>
+        <p>$29.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash7.jpg">
+        <h3>Regal Sapphire Bowl</h3>
+        <p>$12.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/COBBLE BIANCA R1.jpg" >
+        <h3>Cobble Bianca</h3>
+        <p>$25.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/pots5.jpg">
+        <h3>Minimalist White Pots</h3>
+        <p>$30.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash9.jpg">
+        <h3>Silken Wave Sink</h3>
+        <p>$20.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash14.jpg">
+        <h3>Cobble Dove</h3>
+        <p>$35.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash10.jpg">
+        <h3>Cobble Fossil</h3>
+        <p>$12.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/COBBLE GRAFITE R1.jpg">
+        <h3>Cobble Grafite</h3>
+        <p>15.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash11.jpg">
+        <h3>StoneShadow Basin</h3>
+        <p>$13.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/wash12.jpg">
+        <h3>FrostPetal Bowl</h3>
+        <p>$30.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/pots11.jpg">
+        <h3>Cobble Irone</h3>
+        <p>$20.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/COBBLE PEACH R1.jpg">
+        <h3>Cobble peach</h3>
+        <p>$10.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/COBBLE URBAN R1.jpg">
+        <h3>Cobble Urban</h3>
+        <p>$13.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/pots2.jpg" >
+        <h3>Ethnic Motif Pots</h3>
+        <p>$32.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/pots4.jpg" >
+        <h3>Contemporary Pots</h3>
+        <p>$35.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/pots5.jpg">
+        <h3>Minimalist White Pots</h3>
+        <p>$30.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/pots6.jpg">
+        <h3>Terracurve Duo</h3>
+        <p>$25.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/pots7.jpg">
+        <h3>Blue Lotus Bowl</h3>
+        <p>$39.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/pots37.jpg">
+        <h3>Mint Maze</h3>
+        <p>$29.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/DAVIA FOG DARK R1.jpg">
+        <h3>Davia Fog Dark</h3>
+        <p>$30.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image/DAVIA FOG LIGHT R1.jpg">
+        <h3>Davia Fog Light</h3>
+        <p>$35.00</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Ceramic Shop. All rights reserved.</p>
+  </footer>
+</body>
+</html>

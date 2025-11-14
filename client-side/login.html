@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | SPARKEL</title>
+  <style>
+     * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Helvetica Neue', sans-serif;
+    color: #000;
+    background-color: #f7f7f7;
+}
+
+.container-nav {
+     display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+    margin: 0 auto; 
+    padding: 0 30px;
+}
+
+header {
+    background-color: #fdfdfd;
+    border-bottom: 1px solid #e0e0e0; 
+    padding: 10px 0; 
+    width: 100%;
+}
+
+.logo {
+    font-size: 2rem; 
+    font-weight: bold;
+    color: #000;
+}
+
+.nav-link {
+    display: flex; 
+    list-style: none; 
+    gap: 45px; 
+    padding: 0;
+    margin: 0;
+}
+
+.nav-link a {
+    text-decoration: none; 
+    color: #333;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+
+    .login {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .login a {
+      text-decoration: none;
+      color: #333;
+      font-size: 1rem;
+      transition: color 0.3s ease;
+    }
+
+    .login a:hover {
+      color: #5a94da;
+    }
+
+    .cart {
+      font-size: 1.3rem;
+      cursor: pointer;
+    }
+
+    /* ===== Main Form Section ===== */
+    main {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 60px 20px;
+    }
+
+    .form-box {
+      background: #fff;
+      padding: 40px;
+      border-radius: 8px;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+      max-width: 400px;
+      width: 100%;
+    }
+
+    .form-box h2 {
+      margin-bottom: 20px;
+      color: #333;
+      font-size: 24px;
+      text-align: center;
+    }
+
+    input[type="text"],
+    input[type="password"] {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      background-color: #e9f0ff;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 14px;
+      color: #222;
+      outline: none;
+      transition: border-color 0.3s ease;
+    }
+
+    input:focus {
+      border-color: #5a94da;
+    }
+
+    .btn {
+      padding: 12px;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 14px;
+      border-radius: 4px;
+      transition: background-color 0.3s ease;
+      width: 100%;
+    }
+
+    .login-btn {
+      background-color: #5a94da;
+      color: white;
+    }
+
+    .login-btn:hover {
+      background-color: #3a6fb0;
+    }
+
+    .login-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    /* ===== Footer ===== */
+     footer {
+      background-color: #ccc;
+      padding: 20px 30px;
+      text-align: center;
+      font-size: 0.95rem;
+      color: #555;
+      margin-top: 12%;
+      box-shadow: 0 -1px 3px rgba(0, 0, 0, 0.05);
+    }
+
+
+    /* ===== Responsive ===== */
+    @media (max-width: 768px) {
+      .nav-link {
+        gap: 20px;
+      }
+
+      .form-box {
+        padding: 30px 20px;
+      }
+
+      .form-box h2 {
+        font-size: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- ===== Header ===== -->
+  <header>
+    <div class="container-nav">
+      <div class="logo">SPARKEL</div>
+      <nav>
+        <ul class="nav-link">
+          <li><a href="home.html">🏠 HOME</a></li>
+          <li><a href="product.html">🛍️ PRODUCTS</a></li>
+          <li><a href="about.html">ℹ️ ABOUT US</a></li>
+          <li><a href="contact.html">✉️ CONTACT US</a></li>
+        </ul>
+      </nav>
+      <div class="login">
+        <a href="login.html">LOGIN</a>
+        <span class="cart"><a href="add-to-cart.html">🛒</a></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Main Section ===== -->
+  <main>
+    <div class="form-box">
+      <h2>LOGIN</h2>
+      <form id="loginForm">
+        <input type="text" id="username" placeholder="Username">
+        <span id="userError" style="color:red; font-size:14px;"></span>
+
+        <input type="password" id="password" placeholder="Password">
+       <span id="passError" style="color:red; font-size:14px;"></span>
+
+        <div class="login-actions">
+          <button type="submit" class="btn login-btn" onclick="validateLogin(event)">LOGIN</button>
+        </div>
+      </form>
+    </div>
+  </main>
+  <script src="client_script.js"></script>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <p>© 2025 Ceramic Shop. All rights reserved.</p>
+  </footer>
+</body>
+</html>

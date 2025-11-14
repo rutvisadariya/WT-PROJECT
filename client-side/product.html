@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>product</title>
+ <style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Helvetica Neue', sans-serif;
+    color: #000;
+    background-color: #f7f7f7;
+}
+
+.container-nav {
+     display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+    margin: 0 auto; 
+    padding: 0 30px;
+}
+
+header {
+    background-color: #fdfdfd;
+    border-bottom: 1px solid #e0e0e0; 
+    padding: 10px 0; 
+    width: 100%;
+}
+
+.logo {
+    font-size: 2rem; 
+    font-weight: bold;
+    color: #000;
+}
+
+.nav-link {
+    display: flex; 
+    list-style: none; 
+    gap: 45px; 
+    padding: 0;
+    margin: 0;
+}
+
+.nav-link a {
+    text-decoration: none; 
+    color: #333;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.login{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+} 
+
+.login a {
+    text-decoration: none;
+    color: #333;
+    font-size: 1rem;
+}    
+
+.cart {
+    size: 50px;
+    cursor: pointer;
+}
+
+.section {
+    background-color: #f7f7f7;
+    padding: 30px 0;
+}
+
+.section-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.section-text {
+    flex: 1;
+    width: 50px;
+}
+
+.subtitle {
+    font-size: 50px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    color: #555;
+    padding-left: 79px;
+}
+
+.title {
+    font-size: 100px;
+    font-weight: 500;
+    padding-left: 75px; 
+}
+
+.section-image {
+    flex: 1;
+    min-width: 300px;
+    text-align: right;
+}
+
+.section-image img {
+    width: 650px;
+    height: auto;
+    border-radius: 5px;
+    padding:30px 70px;
+    padding-right: 20px;
+}
+footer {
+      background-color: #ccc;
+      padding: 20px 30px;
+      text-align: center;
+      font-size: 0.95rem;
+      color: #555;
+      margin-top: 3%;
+      box-shadow: 0 -1px 3px rgba(0, 0, 0, 0.05);
+    }
+
+@media (width: 768px) {
+    .title {
+        font-size: 50px;
+    }
+
+    .subtitle {
+        font-size: 25px;
+    }
+
+    .section-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .section-image {
+        text-align: center;
+        padding-left: 0;
+        margin-top: 20px;
+        border-radius: 25px;
+    }
+}
+
+
+
+
+
+/*product*/
+.contact-heading {
+    text-align: center;
+    font-size: 25px;
+    margin: 40px 20px 20px;
+    font-weight: bold;
+    color: #333;
+}
+
+.contact-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 500px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.contact-box {
+    display: flex;
+    align-items: left;
+    justify-content: left;
+    background-color: #ffffff;
+    padding: 30px;
+    gap: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.icon {
+    font-size: 22px;
+    min-width: 40px;
+}
+
+.details h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+    color: #111;
+    font-weight: 700;
+}
+
+.details p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.5;
+}
+
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 2em;
+}
+
+.product-card {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  width: 250px;
+  height: 220%;
+  padding: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.product-card:hover {
+  transform: scale(1.03);
+}
+
+.product-card img {
+  width: 100%;
+  height: 160px;
+  border-radius: 5px;
+}
+
+.product-card h3 {
+  margin: 10px 0 5px;
+  font-size: 18px;
+}
+
+.product-card p {
+  font-size: 16px;
+  color: #0363d9;
+  margin: 5px 0 15px;
+}
+
+.product-card button {
+  padding: 10px 15px;
+  border: none;
+  background-color: #5a94da;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.2s;
+  display: flex;
+  justify-items: center;
+}
+
+.product-card button:hover {
+  background-color: #5a94da;
+}
+
+.sub-nav ul {
+   justify-content: center;
+   text-align: center;
+   padding: 0;
+   display: flex;
+   gap: 25px;
+   width: 50%;
+   margin-left: 25%;
+   text-decoration: bullets none;
+   background-color: #ededed;
+}
+
+.nav-links li,
+.sub-nav ul li {
+  margin: 15px 0;
+  list-style: none;
+}
+
+.nav-links a,
+.sub-nav a {
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+}
+
+.nav-links a:hover,
+.sub-nav a:hover {
+  color: #000000;
+  text-decoration: bullets none;
+}
+
+.sub-nav {
+  margin-top: 15px;
+}
+
+ </style>
+</head>
+<body>
+   <header>
+        <div class="container-nav">
+            <div class="logo">SPARKEL</div>
+            <nav>
+                <ul class="nav-link">
+                    <li><span><a href="home.html">🏠HOME</a></span></li>
+                    <li><span><a href="product.html">🛍️PRODUCTS</a></span></li>
+                    <li><span><a href="about.html">ℹ️ABOUT US</a></span></li>
+                    <li><span><a href="contact.html">✉️CONTACT US</a></span></li>
+                </ul>
+            </nav>
+            <div class="login">
+                <a href="login.html">Login</a>
+                <span class="cart"><a href="add-to-cart.html">🛒</a></span>
+            </div>
+        </div>
+   </header>
+
+  <main>
+  <div class="sub-nav">
+    <ul>
+      <li><a href="tiles.html">TILES</a></li>
+      <li><a href="pots.html">POTS</a></li>
+      <li><a href="washbasin.html">WASH-BASIN</a></li>
+    </ul>
+  </div>
+
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="image/rock-11.jpg" >
+        <h3>Morden Rock</h3>
+        <p>$25.00</p>
+        <button onclick="add.html">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="image/pots12.jpg" >
+        <h3>Archie Grey</h3>
+        <p>$12.00</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="image/wash5.jpg">
+        <h3>Navy Elegance Bowl</h3>
+        <p>$30.00</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="image/COBBLE ANCHOR R1.jpg" >
+        <h3>Cobble Anchor</h3>
+        <p>$18.00</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="image/pots3.jpg" >
+        <h3>painted Square Pots</h3>
+        <p>$29.00</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="image/wash7.jpg">
+        <h3>Regal Sapphire Bowl</h3>
+        <p>$12.00</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="image/COBBLE BIANCA R1.jpg" >
+        <h3>Cobble Bianca</h3>
+        <p>$25.00</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="image/pots5.jpg">
+        <h3>Minimalist White Pots</h3>
+        <p>$30.00</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="image/wash9.jpg">
+        <h3>Silken Wave Sink</h3>
+        <p>$20.00</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="image/pots2.jpg">
+        <h3>Cobble Dove</h3>
+        <p>$35.00</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="image/COBBLE FOSSIL R1.jpg">
+        <h3>Cobble Fossil</h3>
+        <p>$12.00</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="image/COBBLE GRAFITE R1.jpg">
+        <h3>Cobble Grafite</h3>
+        <p>15.00</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="image/wash11.jpg">
+        <h3>StoneShadow Basin</h3>
+        <p>$13.00</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="image/wash12.jpg">
+        <h3>FrostPetal Bowl</h3>
+        <p>$30.00</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="image/pots11.jpg">
+        <h3>Cobble Irone</h3>
+        <p>$20.00</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="image/COBBLE PEACH R1.jpg">
+        <h3>Cobble peach</h3>
+        <p>$10.00</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="image/COBBLE URBAN R1.jpg">
+        <h3>Cobble Urban</h3>
+        <p>$13.00</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="image/pots2.jpg" >
+        <h3>Ethnic Motif Pots</h3>
+        <p>$32.00</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="image/pots4.jpg" >
+        <h3>Contemporary Pots</h3>
+        <p>$35.00</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="image/pots5.jpg">
+        <h3>Minimalist White Pots</h3>
+        <p>$30.00</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="image/pots6.jpg">
+        <h3>Terracurve Duo</h3>
+        <p>$25.00</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="image/pots7.jpg">
+        <h3>Blue Lotus Bowl</h3>
+        <p>$39.00</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="image/pots37.jpg">
+        <h3>Mint Maze</h3>
+        <p>$29.00</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="image/DAVIA FOG DARK R1.jpg">
+        <h3>Davia Fog Dark</h3>
+        <p>$30.00</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="image/DAVIA FOG LIGHT R1.jpg">
+        <h3>Davia Fog Light</h3>
+        <p>$35.00</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Ceramic Shop. All rights reserved.</p>
+  </footer>
+</body>
+</html>

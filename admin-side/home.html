@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ceramic Shop - Home</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    /* ===== Reset and Base Styles ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      background-color: #f7f7f7;
+      color: #333;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    /* ===== Navigation / Header ===== */
+    header {
+      background-color: #ffffff;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      font-weight: bold;
+      color: #000;
+      letter-spacing: 1px;
+    }
+
+    nav ul {
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      font-weight: 600;
+      font-size: 1rem;
+      padding: 6px 0;
+      transition: color 0.3s ease, border-bottom 0.3s ease;
+      color: #000;
+    }
+
+    nav ul li a:hover {
+      color: #3498db;
+      border-bottom: 2px solid #3498db;
+    }
+
+    .login {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .cart a {
+      font-size: 1.4rem;
+    }
+
+    /* ===== Main Content / Products ===== */
+    main {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      padding: 40px 20px;
+      background-color: #f7f7f7;
+    }
+
+    .product-card {
+      background-color: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+       margin-top: 5%;
+      width: 220px;
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .product-card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+    }
+
+    .product-card p {
+      font-size: 1rem;
+      margin-bottom: 15px;
+      color: #666;
+    }
+
+     footer {
+      background-color: #ccc;
+      padding: 20px 30px;
+      text-align: center;
+      font-size: 0.95rem;
+      color: #555;
+      margin-top: auto;
+      box-shadow: 0 -1px 3px rgba(0, 0, 0, 0.05);
+    }
+
+
+    /* ===== Responsive ===== */
+    @media (max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-start;
+        margin-top: 10px;
+      }
+
+      .login {
+        margin-top: 10px;
+      }
+
+      main {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">SPARKEL</div>
+    <nav>
+      <ul>
+        <li><a href="home.html" class="active">🏠 HOME</a></li>
+        <li><a href="product.html">🛍️ PRODUCTS</a></li>
+        <li><a href="dashboard.html">📊 DASHBOARD</a></li>
+        <li><a href="addproduct.html">➕ ADD PRODUCT</a></li>
+        <li><a href="order.html">📦 ORDER</a></li>
+        <li><a href="logout.html">🚪 LOGOUT</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Products -->
+  <main>
+    <div class="product-card">
+     <img src="image/MADOX CREMA R1.jpg">
+        <h3>Madox Crema</h3>
+        <p>$36.00</p>
+    </div>
+
+    <div class="product-card">
+      <img src="image/pots2.jpg" >
+        <h3>Ethnic Motif Pots</h3>
+        <p>$32.00</p>
+    </div>
+
+     <div class="product-card">
+      <img src="image/wash12.jpg">
+        <h3>FrostPetal Bowl</h3>
+        <p>$30.00</p>
+    </div>
+
+     <div class="product-card">
+       <img src="image/MADOX ERTH R1.jpg">
+        <h3>Madox Erth</h3>
+        <p>$41.00</p>
+    </div>
+
+     <div class="product-card">
+      <img src="image/pots11.jpg">
+        <h3>Zen Buddy Planter</h3>
+        <p>$29.00</p>
+    </div>
+
+    <!-- Add more products as needed -->
+  </main>
+  <footer>
+    <p>&copy; 2025 Ceramic Shop. All rights reserved.</p>
+  </footer>
+</body>
+</html>
